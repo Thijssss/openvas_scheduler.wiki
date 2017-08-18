@@ -1,1 +1,1 @@
-Welcome to the openvas_scheduler wiki!
+![](https://i.imgur.com/nlIyovo.jpg)
